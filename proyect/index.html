@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>CSS Template Float</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="./estilos/estilo.css">
+    <link rel="stylesheet" href="./estilos/flexboxgrid.min.css">
+    <meta name="viewport" content="width-device-width, initial-scale=1">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <script type="text/javascript">
+        function muestra(capa) {
+            var capas = document.getElementsByTagName("div")
+            for (var i = 0; i < capas.length; i++) {
+                if (capas[i].className == "articulo visible")
+                    capas[i].className = "articulo oculto";
+            }
+            var elemento = document.getElementById(capa);
+            elemento.className = "articulo visible";
+        }
+    </script>
+    
+</head>
+
+<body>
+    <div class="container">
+        <header class="row">
+            <div class="col-xs-12">
+                <h2 class="header">Sundar Pichai</h2>
+            </div>
+
+        </header>
+        <section class="row">
+            <div class="col-xs-12 col-md-3">
+                <nav>
+                    <div class="nav">
+                        <ul>
+                            <li><a href="#" onclick="muestra('arti1')">Biografia</a></li>
+                            <li><a href="#" onclick="muestra('arti2')">Estilos</a></li>
+                            <li><a href="#" onclick="muestra('arti3')">Carrera profesional</a></li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+            <div class="col-xs-12 col-md-9">
+                <article>
+                    <div id="arti1" class="articulo visible">
+                        <h1>Biografia</h1>
+                        <p>Pichai empezó trabajando como ingeniero de materiales y pasó un tiempo en la consultora
+                            McKinsey antes de entrar a Google en 2004. Allí se encargó de dirigir proyectos muy
+                            importantes, como el navegador Chrome y el sistema ChromeOS, además de ser uno de los
+                            responsables de Google Drive.<a href="https://es.wikipedia.org/wiki/Sundar_Pichai">wikipedia</a> </p>
+                        <p>También dirigió el avance de aplicaciones que usamos a diario,
+                            como Gmail y Google Maps. Por todo este éxito, apareció en la lista de las personas más
+                            influyentes de la revista Time en 2016 y 2020...</p>
+                            <p><img src="./imagines/Sundar_Pichai_-_2023_(cropped).jpg" alt=""></p>
+                    </div>
+                </article>
+
+
+                <article>
+                    <div id="arti2" class="articulo oculto">
+                        <h1>Estudios</h1>
+                        <p>Pichai es egresado del Instituto Indio de Tecnología de Kharagpur, donde obtuvo su
+                            licenciatura en tecnología y fue distinguido con la Medalla de Plata del Instituto.
+                            Posteriormente, continuó su formación en Estados Unidos, obteniendo una maestría en Ciencias
+                            por la Universidad de Stanford y un MBA por la Wharton School de la Universidad de
+                            Pensilvania, institución donde además recibió el reconocimiento como Siebel Scholar.</p>
+                            <table>
+                                <tr>
+                                    <th>Nacimiento</th>
+                                    <th>Residencia</th>
+                                    <th>Nacionalidad</th>
+                                </tr>
+                                <tr>
+                                    <td>10 de junio de 1972 Ver y modificar los datos en Wikidata (53 años)
+Madurai (India) Ver y modificar los datos en Wikidata</td>
+                                    <td>Estados Unidos Ver y modificar los datos en Wikidata</td>
+                                    <td>Estadounidense e india</td>
+                                </tr>
+                            </table>
+                            
+                    </div>
+
+                    <article>
+                        <div id="arti3" class="articulo oculto">
+                            <h1>Carrera profesional</h1>
+                            <p>Su etapa en Google comenzó en 2004, año en el que asumió el liderazgo de proyectos de
+                                software fundamentales, tales como Google Chrome y Chrome OS, además de desempeñar un
+                                papel crucial en el nacimiento de Google Drive. Con el tiempo, su influencia se extendió
+                                a la supervisión de herramientas globales como Gmail y Google Maps. Entre sus hitos
+                                destacados se encuentran la presentación de Chrome OS en noviembre de 2009 y el anuncio
+                                del formato WebM junto al códec de vídeo de código abierto VP8 en mayo de 2010.
+                                Asimismo, desde abril de 2011, forma parte de la directiva de Jive Software.</p>
+                        </div>
+
+                    </article>
+            </div>
+        </section>
+
+        <footer class="row">
+            <div class="col-xs-12">
+                <div class="footer">
+                    <p>Footer</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>
